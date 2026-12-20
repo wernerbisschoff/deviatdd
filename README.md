@@ -12,7 +12,7 @@ agent and your project's existing checks. No installation is required.
 implementation project, not the definition of compliance. Your project
 supplies its own constraints, risks and verification commands.
 
-Looking for the old CLI? See the [preserved implementation](https://github.com/wernerbisschoff/deviatdd/tree/99cb76be9bf23939721c66e574624322e5eb9449).
+Looking for the old CLI? See the [preserved implementation](https://github.com/wernerbisschoff/deviatdd/tree/5b4e0fa912be886393595c25646bfa6f022ca0d0).
 
 ## Start with one outcome
 
