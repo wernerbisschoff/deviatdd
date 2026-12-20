@@ -11,6 +11,8 @@ agent and your project's existing checks. No installation is required.
 [BuildBard](https://github.com/wernerbisschoff/buildbard) is the reference
 implementation project, not the definition of compliance. Your project
 supplies its own constraints, risks and verification commands.
+The method's obligations and their primary sources are recorded in the
+[research basis](docs/research.md).
 
 Looking for the old CLI? See the [preserved implementation](https://github.com/wernerbisschoff/deviatdd/tree/5b4e0fa912be886393595c25646bfa6f022ca0d0).
 
@@ -33,10 +35,16 @@ For the cart, a single issue and task suffice if the quantity policy is
 already settled. A change to the shared checkout contract needs agreement
 from its owners first.
 
+*Research: intent, representation and reviewed-brief evidence in [Mind the Intent Gap](https://arxiv.org/abs/2610.37340), [MAGE](https://arxiv.org/abs/2608.25174) and [Agile-V](https://arxiv.org/abs/2605.20456). The three-level naming is a DeviaTDD choice — see the [research basis](docs/research.md).*
+
 ## Rules of practice
 
 These obligations apply to the project being changed. A tool's own passing
 tests cannot establish that the user's software works.
+
+Each rule has a [research basis](docs/research.md) that cites primary sources,
+notes where evidence is adjacent rather than direct, and marks choices that
+are DeviaTDD's own.
 
 ### 1. Establish intent and authority
 
@@ -46,6 +54,8 @@ If intent changes, pause affected work. Preserve the earlier decision and
 accepted work, record the approved amendment, and resume at the earliest
 affected decision. Do not accept stale work, proof or consent. If the impact
 is unclear, stop and ask the owner.
+
+*Research: [Mind the Intent Gap](https://arxiv.org/abs/2610.37340), [Humanize](https://arxiv.org/abs/2610.08900), [MAGE](https://arxiv.org/abs/2608.25174), [Agile-V](https://arxiv.org/abs/2605.20456). The amendment protocol is a DeviaTDD choice.*
 
 ### 2. Spend agent effort on decisions
 
@@ -57,6 +67,8 @@ Count progress only for a verifiable change, evidence that changes the next
 action (including a failed experiment that rules something out), or a
 specific blocker with a next owner. A rewritten plan alone does not count.
 Retry only with new evidence or a different approach.
+
+*Research: constrain–delegate–validate in [Professional Developers Don't Vibe, They Control](https://arxiv.org/abs/2512.14012); governance conversion in [Cheap Code, Costly Judgment](https://arxiv.org/abs/2607.01087); structured prompts in [PRIME](https://doi.org/10.20944/preprints202601.1479.v1).*
 
 ### 3. Protect the expectation
 
@@ -78,6 +90,8 @@ refactoring**:
 4. **Refactor:** Simplify where useful. Repeat affected checks and independent
    judgment on the changed candidate before acceptance.
 
+*Research: RED — context pollution and test-first ordering ([TDAID](https://www.awesome-testing.com/2025/10/test-driven-ai-development-tdaid), [TDD Agent Development](https://agentpatterns.ai/verification/tdd-agent-development/), [TDD Governance](https://arxiv.org/abs/2604.26615)); GREEN — test tampering ([TDFlow](https://arxiv.org/abs/2510.23761), [EvilGenie](https://arxiv.org/abs/2511.21654)); Judge — verification gap and independent review ([IACDM](https://arxiv.org/abs/2604.16399), [Humanize](https://arxiv.org/abs/2610.08900), [PRIME](https://doi.org/10.20944/preprints202601.1479.v1)); Refactor — [Red-Green-Refactor with Agents](https://agentpatterns.ai/verification/red-green-refactor-agents/). Empirical TDD studies find ordering effects confounded with cycle length and refactoring — see the [research basis](docs/research.md).*
+
 Do not fabricate RED for work that should preserve behaviour. For a pure
 refactor compare behaviour before and after. For documentation, follow the
 instructions against the named version. For test pruning, show that a
@@ -97,6 +111,8 @@ Obtain explicit acceptance before delivery. Silence, feedback and expired
 approval are not consent. Deliver only the reviewed result; changes affecting
 the decision require fresh evidence and acceptance.
 
+*Research: risk-adaptive acceptance in [Agile-V](https://arxiv.org/abs/2605.20456); the verification gap in [IACDM](https://arxiv.org/abs/2604.16399); review exhaustion and trust throttling in [Good Vibrations?](https://arxiv.org/abs/2509.12491) and [Professional Developers Don't Vibe, They Control](https://arxiv.org/abs/2512.14012); benchmark gaming in [Dissecting the SWE-Bench Leaderboards](https://arxiv.org/abs/2506.17208) and [SpecBench](https://arxiv.org/abs/2605.21384). The consent protocol is a DeviaTDD choice.*
+
 ### 5. Learn without adding ceremony
 
 Use the existing issue closeout to say what changed and how you know.
@@ -108,8 +124,11 @@ For recurring or costly failures, propose a preventive check or replace
 stale guidance. Show the fault it prevents. Project owners decide changes
 to their rules. Sometimes there is nothing durable to add.
 
+*Research: file-level observability and falsifiable edits in [Agentic Harness Engineering](https://arxiv.org/abs/2604.25850); governance conversion in [Cheap Code, Costly Judgment](https://arxiv.org/abs/2607.01087); measured versus perceived productivity in the [METR RCT](https://arxiv.org/abs/2507.09089).*
+
 ## Apply the method
 
 - [Worked example: the zero-quantity defect and an interrupted fix](examples/cart.md)
 - [Assess a workflow against the method](conformance.md)
+- [Research basis and references](docs/research.md)
 - [Propose an improvement](CONTRIBUTING.md) · [MIT license](LICENSE)
